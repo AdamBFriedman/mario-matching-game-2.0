@@ -18,6 +18,8 @@ npx playwright install chromium
 npm test
 ```
 
+Netlify builds with Node.js 24 and publishes the Vite `dist` directory.
+
 The victory sound plays when all pairs are matched; browser audio settings may prevent playback.
 
 Dependabot checks npm packages and GitHub Actions weekly. Its pull requests,
